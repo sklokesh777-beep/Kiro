@@ -1,0 +1,546 @@
+# MODULE 5 — BUDGET & BUDGETARY CONTROL
+### Complete, Verified Exam Notes (Theory + 15 Solved Problems)
+
+> All 15 numerical solutions in this file have been independently re-worked and verified.
+> Currency: ₹. "u" = units. Closing/Opening = closing/opening stock unless stated.
+
+---
+
+# PART 1 — THEORY
+
+## 1.1 Key Definitions
+- **Budget** (Crown & Howard): *A pre-determined statement of management policy for a given period, which provides a standard for comparison with the results actually achieved.* It is a **blueprint of a plan expressed in quantitative terms.**
+- **Budgeting**: the technique of *formulating* budgets.
+- **Budgetary Control** (Brown & Howard): a system of controlling costs that includes (i) preparing budgets, (ii) coordinating departments & fixing responsibilities, (iii) recording actuals, (iv) comparing actual vs budgeted, and (v) acting on results to achieve maximum profitability.
+
+**Three cardinal features:** **Planning → Coordinating → Control.**
+
+## 1.2 Requirements of a Sound Budgetary Control System
+1. **Clarify objectives** – vague goals → unrealistic budgets.
+2. **Proper delegation** of authority & responsibility (responsibility centres).
+3. **Proper communication** – fast upward & downward flow.
+4. **Budget education** – staff see it as an efficiency tool, not a whip.
+5. **Participation** of all employees (bottom-up input).
+6. **Flexibility** – adjust to changed circumstances.
+7. **Motivation** – align staff interest with targets.
+
+## 1.3 Advantages
+Maximisation of profit · Coordination across departments · Specific aims for each dept · Tool for measuring performance (enables **Management by Exception**) · Economy in spending · Determines weaknesses · Enables corrective action · Cost consciousness · Reduces costs · Allows incentive schemes.
+
+## 1.4 Limitations
+Based on **estimates** (never fully accurate) · Danger of **rigidity** if not revised · **Cannot replace management** (only a tool) · **Opposition from staff** (dislike being evaluated) · **Expensive** to install & run.
+
+## 1.5 Classification of Budgets
+
+**A) By function** (these build up to the Master Budget):
+Sales · Production · Production Cost · Raw Material · Purchases · Labour · Production Overhead · Selling & Distribution · Administration Cost · Cash · Capital Expenditure.
+
+**B) By capacity / level of activity:** Fixed Budget · Flexible Budget.
+
+### Fixed vs Flexible Budget
+| Fixed Budget | Flexible Budget |
+|---|---|
+| Assumes **static** conditions | Assumes **changing** conditions |
+| Prepared for **one** level of activity | Prepared for **many** levels |
+| Figures **not changed** when actual level changes | Figures **adjusted** to actual level |
+| Meaningful comparison **impossible** if levels differ | Meaningful comparison **possible** at any level |
+| Of little use in a changing environment | Very useful in a changing environment |
+
+## 1.6 Cost Behaviour (the foundation of every flexible/master budget)
+| Type | Total cost as output rises | Per-unit cost as output rises | Examples |
+|---|---|---|---|
+| **Variable** | Rises in direct proportion | **Constant** | Direct material, direct labour, variable OH |
+| **Fixed** | **Constant** (within relevant range) | **Falls** (dilution → economies of scale) | Rent, depreciation, manager salary, insurance |
+| **Semi-variable (mixed)** | Rises, but not proportionately | Falls, but not proportionately | Electricity, repairs, indirect labour |
+
+**Golden rule:** *Total fixed cost stays constant but falls per unit; total variable cost changes but stays constant per unit.*
+
+> **Costing hierarchy (cost-sheet order):**
+> Direct Material + Direct Labour + Direct Expenses = **Prime Cost**
+> Prime Cost + Factory/Works OH = **Works/Factory Cost**
+> Works Cost + Admin OH = **Cost of Production**
+> Cost of Production + Selling & Distribution OH = **Cost of Sales**
+
+---
+
+# PART 2 — FORMULA QUICK-REFERENCE
+
+**Flexible budget scaling**
+- Variable cost at new level = (Base variable cost ÷ Base level) × New level  → equivalently, per-unit rate × new units.
+- Fixed cost → **carry the total unchanged**; recompute per-unit only if asked.
+- Semi-variable → **split first** into fixed + variable, scale only the variable part, then re-add fixed.
+
+**High-Low method (to split a semi-variable cost)**
+- Variable rate = (Cost at high level − Cost at low level) ÷ (High units − Low units)
+- Fixed = Total cost at any level − (Variable rate × units at that level)
+
+**Production Budget**
+- Budgeted Production = Budgeted **Sales** + Desired **Closing** FG stock − **Opening** FG stock
+
+**Material Usage (Consumption) Budget**
+- Material consumed = Budgeted **Production** × material required per unit *(never use sales units)*
+
+**Material Purchase Budget**
+- Purchases = Material consumed + Closing RM stock − Opening RM stock
+
+**Material Procurement Budget WITH "materials on order"**
+- Purchases (to be ordered) = Consumption + Closing stock + **Closing orders** − Opening stock − **Opening orders**
+
+**Cash Budget (Receipts & Payments method)**
+- Closing balance = Opening balance + Total Receipts − Total Payments
+- Exclude all **non-cash items** (depreciation, provisions, amortisation).
+- Apply credit lags exactly: "month following" = 1-month lag (t→t+1); "second month following" = 2-month lag (t→t+2).
+
+**Marginal-costing / profit planning (master budget)**
+- Contribution per unit = Selling Price − Variable Cost per unit
+- Required Contribution = Fixed Cost + Target Profit
+- Profit = Total Contribution − Fixed Cost
+
+---
+
+# PART 3 — COMMON EXAM TRAPS & PRESENTATION TIPS
+
+**Traps to avoid**
+1. **Don't unitise fixed costs.** "Fixed OH ₹10/unit at 5,000 u" means total ₹50,000 — keep ₹50,000, don't do ₹10 × 7,000.
+2. **Split semi-variable costs BEFORE scaling.** Never scale the whole mixed amount.
+3. **Step-cost % increases are additive on the BASE**, not compounded (e.g. "+10% then a further +5%" = +15% on the original base — see Q2).
+4. **Materials are consumed by PRODUCTION, not SALES.** Always build the production budget first (Q11, Q12, Q15).
+5. **Purchase vs Usage are different** — usage adjusts FG stock (in production budget); purchases adjust RM stock.
+6. **Closing orders are ADDED, opening orders SUBTRACTED** in a procurement budget (Q11).
+7. **Carry negative cash forward as negative** (overdraft) — don't reset to zero (Q6, Q7).
+8. **No lag stated → pay in the same month** (e.g. wages in Q6).
+9. **Cash discount applies only to the immediate cash-sale portion**, not gross sales (Q7).
+10. **Annualise monthly figures** in annual budgets (Q14: ×12).
+11. **Watch reversed date order** in stock tables — newer date = closing (Q10).
+12. **Read % vs absolute increments** (Q9: Cold Cream is +25,000 units, not +25%).
+
+**Presentation (to score full marks)**
+- Use a neat **columnar** statement with a clear title and period.
+- Show **Per Unit** and **Total** columns where relevant.
+- Follow the **cost-sheet order** (Prime → Works → Production → Sales).
+- **Always append working notes** below the statement (graders give ~30–40% weight to WN).
+- Denote losses/overdrafts in **(parentheses)**; double-underline final figures.
+
+---
+
+# PART 4 — SOLVED PROBLEMS (all verified)
+
+## Q1 — Flexible Budget (5,000 → 7,000 units)
+**Given (per unit at 5,000 u):** Material 50; Labour 20; Variable OH 15; Fixed OH 10 (total ₹50,000); Admin 10 (5% variable); Selling 6 (20% fixed); Distribution 5 (10% fixed). Total cost of sales ₹116/u.
+
+**Working notes (split semi-variables at the base):**
+- Fixed OH: total stays ₹50,000 → at 7,000 u = ₹7.14/u.
+- Admin (5% var, 95% fixed): var 0.50/u; fixed pool = 5,000 × 9.50 = ₹47,500. At 7,000 = 47,500 + (0.50×7,000) = **₹51,000**.
+- Selling (20% fixed, 80% var): fixed 1.20/u → pool ₹6,000; var 4.80/u. At 7,000 = 6,000 + (4.80×7,000) = **₹39,600**.
+- Distribution (10% fixed, 90% var): fixed 0.50/u → pool ₹2,500; var 4.50/u. At 7,000 = 2,500 + (4.50×7,000) = **₹34,000**.
+
+| Particulars | 5,000 u Total (₹) | 7,000 u Total (₹) |
+|---|---|---|
+| Direct Material (50/u) | 2,50,000 | 3,50,000 |
+| Direct Labour (20/u) | 1,00,000 | 1,40,000 |
+| **Prime Cost** | **3,50,000** | **4,90,000** |
+| Variable OH (15/u) | 75,000 | 1,05,000 |
+| Fixed OH | 50,000 | 50,000 |
+| **Works Cost** | **4,75,000** | **6,45,000** |
+| Administrative Exp | 50,000 | 51,000 |
+| **Cost of Production** | **5,25,000** | **6,96,000** |
+| Selling Exp | 30,000 | 39,600 |
+| Distribution Exp | 25,000 | 34,000 |
+| **TOTAL COST OF SALES** | **5,80,000** | **7,69,600** |
+
+**✓ Answer: Total cost @7,000 u = ₹7,69,600 (≈ ₹109.95/u).**
+
+---
+
+## Q2 — Flexible Budget @ 60/70/90% (forecast profit/loss)
+**Given @50% (base):** Fixed: Salaries 50,000; Rent&Taxes 40,000; Dep 60,000; Admin 70,000 (**fixed total ₹2,20,000, constant**). Variable: Material 2,00,000; Labour 2,50,000; Others 40,000. Semi-var: Repairs 1,00,000; Indirect Labour 1,50,000; Others 90,000. Sales: 60%→11,00,000; 70%→13,00,000; 90%→15,00,000.
+
+**Rules:** Variable scales by (level/50). Semi-variable: no change 45–60%; **+10% on base** for 61–75%; **+15% on base** (10%+5%, additive) above 75%.
+
+| Particulars | 60% | 70% | 90% |
+|---|---|---|---|
+| Fixed (constant) | 2,20,000 | 2,20,000 | 2,20,000 |
+| Material | 2,40,000 | 2,80,000 | 3,60,000 |
+| Labour | 3,00,000 | 3,50,000 | 4,50,000 |
+| Others (var) | 48,000 | 56,000 | 72,000 |
+| **Variable total** | **5,88,000** | **6,86,000** | **8,82,000** |
+| Repairs (semi) | 1,00,000 | 1,10,000 | 1,15,000 |
+| Indirect Labour | 1,50,000 | 1,65,000 | 1,72,500 |
+| Others (semi) | 90,000 | 99,000 | 1,03,500 |
+| **Semi-var total** | **3,40,000** | **3,74,000** | **3,91,000** |
+| **TOTAL COST** | **11,48,000** | **12,80,000** | **14,93,000** |
+| Sales | 11,00,000 | 13,00,000 | 15,00,000 |
+| **Profit / (Loss)** | **(48,000)** | **20,000** | **7,000** |
+
+**✓ Answer: Loss ₹48,000 (60%) · Profit ₹20,000 (70%) · Profit ₹7,000 (90%).**
+*Note the squeeze at 90%: marginal cost of expanding 70→90% (₹2,13,000) exceeds marginal revenue (₹2,00,000).*
+
+---
+
+## Q3 — Overheads @ 50/60/70% + Overhead Recovery Rate
+**Given @60% (base):** Variable: Indirect Labour 10,500; Indirect Material 8,400. Semi-var: Repairs & Maint 7,000 (70% fixed/30% var); Electricity 25,200 (50/50). Fixed: Office+salaries 70,000; Insurance 4,000; Depreciation 20,000. Direct labour hours @60% = 1,20,000.
+
+**Splits:** Repairs → fixed 4,900 + var 2,100. Electricity → fixed 12,600 + var 12,600. Scale variables by (level/60). DLH scale by (level/60): 50%→1,00,000; 70%→1,40,000.
+
+| Particulars | 50% | 60% | 70% |
+|---|---|---|---|
+| Indirect Labour (var) | 8,750 | 10,500 | 12,250 |
+| Indirect Material (var) | 7,000 | 8,400 | 9,800 |
+| Repairs & Maint (semi) | 6,650 | 7,000 | 7,350 |
+| Electricity (semi) | 23,100 | 25,200 | 27,300 |
+| Fixed (94,000 const.) | 94,000 | 94,000 | 94,000 |
+| **TOTAL OVERHEADS** | **1,39,500** | **1,45,100** | **1,50,700** |
+| Direct Labour Hours | 1,00,000 | 1,20,000 | 1,40,000 |
+| **OH Rate / hour (₹)** | **1.395** | **1.209** | **1.0764** |
+
+**✓ Answer: Total OH ₹1,39,500 / ₹1,45,100 / ₹1,50,700; rates ₹1.395 / ₹1.209 / ₹1.0764.**
+*(Rate falls as capacity rises = economies of scale. The ₹1.0764 confirms DLH @70% = 1,40,000, not the misprinted 1,50,000 in some books.)*
+
+---
+
+## Q4 — Flexible Budget @ 80% & 100% (60% = 600 u base)
+**Given @600 u:** Material 100/u; Labour 40/u; Direct Exp 10/u; Factory OH ₹40,000 (40% fixed); Admin ₹30,000 (60% fixed). Output: 80% = 800 u, 100% = 1,000 u.
+
+**Splits:** Factory OH → fixed ₹16,000 + var ₹24,000 (= ₹40/u). Admin → fixed ₹18,000 + var ₹12,000 (= ₹20/u).
+
+| Particulars | 600 u | 800 u | 1,000 u |
+|---|---|---|---|
+| Material (100/u) | 60,000 | 80,000 | 1,00,000 |
+| Labour (40/u) | 24,000 | 32,000 | 40,000 |
+| Direct Exp (10/u) | 6,000 | 8,000 | 10,000 |
+| **Prime Cost** | **90,000** | **1,20,000** | **1,50,000** |
+| Factory OH: Fixed | 16,000 | 16,000 | 16,000 |
+| Factory OH: Variable (40/u) | 24,000 | 32,000 | 40,000 |
+| **Works Cost** | **1,30,000** | **1,68,000** | **2,06,000** |
+| Admin: Fixed | 18,000 | 18,000 | 18,000 |
+| Admin: Variable (20/u) | 12,000 | 16,000 | 20,000 |
+| **TOTAL COST OF PRODUCTION** | **1,60,000** | **2,02,000** | **2,44,000** |
+
+**✓ Answer: Total cost ₹1,60,000 (600 u) · ₹2,02,000 (800 u) · ₹2,44,000 (1,000 u).**
+
+---
+
+## Q5 — Cash Budget (Apr–Jun 2008)
+**Given:** Opening cash 1.4.08 = ₹32,000. Sales: Feb 70,000; Mar 80,000; Apr 96,000; May 1,00,000; Jun 1,20,000. Purchases: Feb 44,000; Mar 56,000; Apr 60,000; May 68,000; Jun 62,000. Wages: Mar 9,000; Apr 9,000; May 11,000. Expenses: Mar 6,000; Apr 7,000; May 9,000.
+**Terms:** Suppliers' credit **2 months**. 25% sales cash, 75% credit collected **1 month** later. Wages & expenses paid **1 month** in arrears. Income tax ₹28,000 in June.
+
+**Working notes**
+- Cash sales (25%): Apr 24,000; May 25,000; Jun 30,000.
+- Debtors (75% of previous month): Apr = 75%×80,000 = 60,000; May = 75%×96,000 = 72,000; Jun = 75%×1,00,000 = 75,000.
+- Creditors (2-month lag): Apr = Feb 44,000; May = Mar 56,000; Jun = Apr 60,000.
+- Wages (1-month lag): Apr 9,000; May 9,000; Jun 11,000. Expenses: Apr 6,000; May 7,000; Jun 9,000.
+
+| Particulars | Apr | May | Jun |
+|---|---|---|---|
+| Opening balance | 32,000 | 57,000 | 82,000 |
+| Cash sales | 24,000 | 25,000 | 30,000 |
+| Collection from debtors | 60,000 | 72,000 | 75,000 |
+| **Total available** | **1,16,000** | **1,54,000** | **1,87,000** |
+| Payment to creditors | 44,000 | 56,000 | 60,000 |
+| Wages | 9,000 | 9,000 | 11,000 |
+| Expenses | 6,000 | 7,000 | 9,000 |
+| Income tax | — | — | 28,000 |
+| **Total payments** | **59,000** | **72,000** | **1,08,000** |
+| **Closing balance** | **57,000** | **82,000** | **79,000** |
+
+**✓ Answer: Closing cash ₹57,000 (Apr) · ₹82,000 (May) · ₹79,000 (Jun).**
+
+---
+
+## Q6 — Cash Budget / Overdraft (XY Co., Apr–Jun)
+**Given:** Opening bank 1 Apr = ₹25,000. Sales: Feb 1,80,000; Mar 1,92,000; Apr 1,08,000; May 1,74,000; Jun 1,26,000. Purchases: Mar 1,44,000; Apr 2,43,000; May 2,46,000; Jun 2,68,000. Wages: Apr 11,000; May 10,000; Jun 15,000.
+**Terms:** All sales on credit → 50% collected in 1st month after sale, 50% in 2nd month after. Creditors paid in month **following** purchase. Wages — **no lag stated → paid same month.**
+
+**Working notes (debtors):**
+- Apr = 50% Mar (96,000) + 50% Feb (90,000) = 1,86,000
+- May = 50% Apr (54,000) + 50% Mar (96,000) = 1,50,000
+- Jun = 50% May (87,000) + 50% Apr (54,000) = 1,41,000
+- Creditors (1-month lag): Apr = Mar 1,44,000; May = Apr 2,43,000; Jun = May 2,46,000.
+
+| Particulars | Apr | May | Jun |
+|---|---|---|---|
+| Opening balance | 25,000 | 56,000 | (47,000) |
+| Collection from debtors | 1,86,000 | 1,50,000 | 1,41,000 |
+| **Total available** | **2,11,000** | **2,06,000** | **94,000** |
+| Payment to creditors | 1,44,000 | 2,43,000 | 2,46,000 |
+| Wages | 11,000 | 10,000 | 15,000 |
+| **Total payments** | **1,55,000** | **2,53,000** | **2,61,000** |
+| **Closing balance** | **56,000** | **(47,000)** | **(1,67,000)** |
+
+**✓ Answer: Surplus ₹56,000 (Apr); overdraft needed ₹47,000 (May) rising to ₹1,67,000 (Jun).**
+
+---
+
+## Q7 — Cash Budget (Apr–Jun 2016)
+**Given:** Opening cash 1 Apr = ₹5,000. Sales: Feb 1,20,000; Mar 1,30,000; Apr 80,000; May 1,16,000; Jun 88,000. Purchases: Mar 1,00,000; Apr 1,04,000; May 1,06,000. Wages: Mar 12,000; Apr 8,000; May 10,000; Jun 8,000. Misc exp: Mar 8,000; Apr 6,000; May 12,000.
+**Terms:** Sales — 20% in month of sale (**less 2% discount**), balance 80% equally in next two months (40% each). Purchases paid month following. Wages: 25% paid in arrears next month (75% current). Misc exp: 1 month arrears. Rent ₹1,000/month **paid quarterly in advance in April**. Advance tax ₹25,000 due 15 June. Investment income ₹5,000 received in April.
+
+**Working notes**
+- Cash sales (20% − 2%): Apr 15,680; May 22,736; Jun 17,248.
+- Debtors (40% each of prior two months): Apr = 40%×120,000 + 40%×130,000 = 1,00,000; May = 40%×130,000 + 40%×80,000 = 84,000; Jun = 40%×80,000 + 40%×116,000 = 78,400.
+- Wages (75% current + 25% prev): Apr = 6,000+3,000 = 9,000; May = 7,500+2,000 = 9,500; Jun = 6,000+2,500 = 8,500.
+- Rent: ₹3,000 in April only. Tax ₹25,000 in June.
+
+| Particulars | Apr | May | Jun |
+|---|---|---|---|
+| Opening balance | 5,000 | 5,680 | (7,084) |
+| Cash sales (net of disc.) | 15,680 | 22,736 | 17,248 |
+| Collection from debtors | 1,00,000 | 84,000 | 78,400 |
+| Investment income | 5,000 | — | — |
+| **Total available** | **1,25,680** | **1,12,416** | **88,564** |
+| Creditors (purchases) | 1,00,000 | 1,04,000 | 1,06,000 |
+| Wages | 9,000 | 9,500 | 8,500 |
+| Misc expenses | 8,000 | 6,000 | 12,000 |
+| Rent (quarterly advance) | 3,000 | — | — |
+| Advance income tax | — | — | 25,000 |
+| **Total payments** | **1,20,000** | **1,19,500** | **1,51,500** |
+| **Closing balance** | **5,680** | **(7,084)** | **(62,936)** |
+
+**✓ Answer: Closing ₹5,680 (Apr) · overdraft ₹7,084 (May) · overdraft ₹62,936 (Jun).**
+
+---
+
+## Q8 — Production Budget & Production Cost Budget (Gamma & Delta)
+**Policy:** Zero closing WIP. Closing FG stock each month = **50% of next month's sales**. ⇒ Opening stock of April = 50% of April sales (since closing March = 50% of April sales).
+**Sales (units):**
+
+| | Apr | May | Jun | Jul | Aug | Sep | Oct |
+|---|---|---|---|---|---|---|---|
+| Gamma | 900 | 1,100 | 1,400 | 1,800 | 2,200 | 2,200 | 1,800 |
+| Delta | 2,900 | 2,900 | 2,500 | 2,100 | 1,700 | 1,700 | 1,900 |
+
+**(a) Production Budget = Sales + Closing − Opening**
+
+**Gamma**
+| | Apr | May | Jun | Jul | Aug | Sep | Total |
+|---|---|---|---|---|---|---|---|
+| Sales | 900 | 1,100 | 1,400 | 1,800 | 2,200 | 2,200 | 9,600 |
+| + Closing | 550 | 700 | 900 | 1,100 | 1,100 | 900 | — |
+| − Opening | 450 | 550 | 700 | 900 | 1,100 | 1,100 | — |
+| **Production** | **1,000** | **1,250** | **1,600** | **2,000** | **2,200** | **2,000** | **10,050** |
+
+**Delta**
+| | Apr | May | Jun | Jul | Aug | Sep | Total |
+|---|---|---|---|---|---|---|---|
+| Sales | 2,900 | 2,900 | 2,500 | 2,100 | 1,700 | 1,700 | 13,800 |
+| + Closing | 1,450 | 1,250 | 1,050 | 850 | 850 | 950 | — |
+| − Opening | 1,450 | 1,450 | 1,250 | 1,050 | 850 | 850 | — |
+| **Production** | **2,900** | **2,700** | **2,300** | **1,900** | **1,700** | **1,800** | **13,300** |
+
+**(b) Production Cost Budget (half-year)**
+Overhead rate = annual OH ÷ annual budgeted output → Gamma = 2,00,000/20,000 = ₹10/u; Delta = 3,75,000/25,000 = ₹15/u.
+
+| Element | Gamma (10,050 u) | Delta (13,300 u) |
+|---|---|---|
+| Direct Material (G 50 / D 80) | 5,02,500 | 10,64,000 |
+| Direct Labour (G 20 / D 30) | 2,01,000 | 3,99,000 |
+| Other Mfg Exp (G 10 / D 15) | 1,00,500 | 1,99,500 |
+| **Total Cost** (G ₹80/u, D ₹125/u) | **8,04,000** | **16,62,500** |
+
+**✓ Answer: Production — Gamma 10,050 u, Delta 13,300 u; Cost — ₹8,04,000 & ₹16,62,500.**
+
+---
+
+## Q9 — Sales Budget (Quantitative-cum-Financial)
+**Adjustments:** Snow Cream — +10% volume in **Zone B only**, price ₹12 (unchanged). Talcum — +20% volume in **both** zones, price cut by ₹1 → **₹14**. Cold Cream — **+25,000 units (absolute)** in **Zone A only**, price ₹16 (unchanged).
+
+| Product | Price | Zone A units | Zone A ₹ | Zone B units | Zone B ₹ | Total units | Total ₹ |
+|---|---|---|---|---|---|---|---|
+| Snow Cream | 12 | 4,00,000 | 48,00,000 | 2,75,000 | 33,00,000 | 6,75,000 | 81,00,000 |
+| Talcum Powder | 14 | 3,00,000 | 42,00,000 | 4,20,000 | 58,80,000 | 7,20,000 | 1,00,80,000 |
+| Cold Cream | 16 | 3,25,000 | 52,00,000 | 3,00,000 | 48,00,000 | 6,25,000 | 1,00,00,000 |
+| **Total** | | **10,25,000** | **1,42,00,000** | **9,95,000** | **1,39,80,000** | **20,20,000** | **2,81,80,000** |
+
+**Working:** Snow B = 2,50,000×1.10 = 2,75,000. Talcum A = 2,50,000×1.20 = 3,00,000; B = 3,50,000×1.20 = 4,20,000. Cold A = 3,00,000+25,000 = 3,25,000.
+
+**✓ Answer: Total budgeted sales = 20,20,000 units = ₹2,81,80,000.**
+
+---
+
+## Q10 — Production Budget (Products A, B, C)
+**⚠ Date order in the table is reversed:** *30 June 2010 = Closing stock; 1 July 2009 = Opening stock.*
+
+| Particulars | A | B | C |
+|---|---|---|---|
+| Sales | 1,50,000 | 1,00,000 | 70,000 |
+| + Closing stock (30 Jun 2010) | 15,000 | 5,000 | 8,000 |
+| **Total required** | **1,65,000** | **1,05,000** | **78,000** |
+| − Opening stock (1 Jul 2009) | 14,000 | 14,500 | 8,000 |
+| **Budgeted Production** | **1,51,000** | **90,500** | **70,000** |
+
+**✓ Answer: A = 1,51,000 u · B = 90,500 u · C = 70,000 u.**
+*Note B: opening (14,500) > closing (5,000) ⇒ production < sales (drawing down surplus stock). C: opening = closing ⇒ production = sales.*
+
+---
+
+## Q11 — Material Procurement Budget (with "materials on order")
+**Given:** Sales 40,000 u. Each product needs **3 units of A** and **4 units of B**. FG: opening 5,000, closing 7,000. Material A: opening stock 12,000, closing stock 15,000, opening orders 7,000, closing orders 8,000. Material B: opening stock 20,000, closing stock 25,000, opening orders 11,000, closing orders 10,000.
+
+**Step 1 – Production** = 40,000 + 7,000 − 5,000 = **42,000 u**.
+**Step 2 – Consumption** = A: 42,000×3 = 1,26,000; B: 42,000×4 = 1,68,000.
+**Step 3 – Procurement** = Consumption + Closing stock + Closing orders − Opening stock − Opening orders.
+
+| Particulars | Material A | Material B |
+|---|---|---|
+| Consumption (production × per-unit) | 1,26,000 | 1,68,000 |
+| + Closing stock | 15,000 | 25,000 |
+| + Closing orders | 8,000 | 10,000 |
+| − Opening stock | 12,000 | 20,000 |
+| − Opening orders | 7,000 | 11,000 |
+| **Purchases (to be ordered)** | **1,30,000** | **1,72,000** |
+
+**✓ Answer: Material A = 1,30,000 u · Material B = 1,72,000 u.**
+*Remember: closing orders ADD, opening orders SUBTRACT.*
+
+---
+
+## Q12 — Materials Purchase Budget
+**Given:** Sales 50,000 u. Each product needs **2 of A** and **3 of B**. FG: opening 10,000, closing 14,000. Material A: opening 12,000, closing 13,000. Material B: opening 15,000, closing 16,000.
+
+**Step 1 – Production** = 50,000 + 14,000 − 10,000 = **54,000 u**.
+
+| Particulars | Material A | Material B |
+|---|---|---|
+| Consumption (54,000 × 2 / × 3) | 1,08,000 | 1,62,000 |
+| + Closing stock | 13,000 | 16,000 |
+| **Total required** | **1,21,000** | **1,78,000** |
+| − Opening stock | 12,000 | 15,000 |
+| **Budgeted Purchases** | **1,09,000** | **1,63,000** |
+
+**✓ Answer: Material A = 1,09,000 u · Material B = 1,63,000 u.**
+
+---
+
+## Q13 — Factory Overhead @ 1,40,000 u (High-Low Method)
+**Given (Volume → 1,20,000 / 1,50,000 u):** Indirect Materials 2,64,000 / 3,30,000; Indirect Labour 1,50,000 / 1,87,500; Maintenance 84,000 / 1,02,000; Supervision 1,98,000 / 2,34,000; Engineering Service 94,000 / 94,000.
+
+**Classification (test per-unit cost at both levels):**
+- Indirect Materials → constant ₹2.20/u ⇒ **100% variable**. @1,40,000 = ₹3,08,000.
+- Indirect Labour → constant ₹1.25/u ⇒ **100% variable**. @1,40,000 = ₹1,75,000.
+- Maintenance → **semi-variable**: var = 18,000/30,000 = ₹0.60/u; fixed = 84,000 − 72,000 = ₹12,000. @1,40,000 = 12,000 + 84,000 = ₹96,000.
+- Supervision → **semi-variable**: var = 36,000/30,000 = ₹1.20/u; fixed = 1,98,000 − 1,44,000 = ₹54,000. @1,40,000 = 54,000 + 1,68,000 = ₹2,22,000.
+- Engineering → unchanged ⇒ **100% fixed** = ₹94,000.
+
+| Item | @1,40,000 u (₹) |
+|---|---|
+| Indirect Materials | 3,08,000 |
+| Indirect Labour | 1,75,000 |
+| Maintenance (12,000 F + 84,000 V) | 96,000 |
+| Supervision (54,000 F + 1,68,000 V) | 2,22,000 |
+| Engineering Service | 94,000 |
+| **Total Factory Overhead** | **8,95,000** |
+
+**✓ Answer: Total factory overhead @1,40,000 u = ₹8,95,000.**
+
+---
+
+## Q14 — Master Budget (Products A & B)
+**Given (per annum):** Sales A 40,00,000 + B 60,00,000 = **₹1,00,00,000**. Direct Material = 40% of sales. Direct Wages = 15 workers × ₹12,000 × 12. Works Manager ₹20,000/m, Foreman ₹15,000/m. Stores & Spares 2½% of sales; Depreciation ₹1,26,000 p.a.; Light & Power ₹50,000 p.a.; Repairs & Maintenance ₹80,000 p.a.; Misc = 10% of direct wages; Admin/Selling/Dist ₹1,40,000 p.a.
+
+**Working notes**
+- Direct Material = 40% × 1,00,00,000 = ₹40,00,000.
+- Direct Wages = 15 × 12,000 × 12 = ₹21,60,000.
+- Stores & Spares = 2.5% × 1,00,00,000 = ₹2,50,000. Misc = 10% × 21,60,000 = ₹2,16,000.
+- Manager 2,40,000 + Foreman 1,80,000 (annualised).
+
+| Particulars | ₹ | ₹ |
+|---|---|---|
+| **Sales (A + B)** | | **1,00,00,000** |
+| Direct Material | 40,00,000 | |
+| Direct Wages | 21,60,000 | |
+| **Prime Cost** | | **61,60,000** |
+| Variable OH: Stores & Spares 2,50,000; Repairs 80,000; Misc 2,16,000 | 5,46,000 | |
+| Fixed OH: Manager 2,40,000; Foreman 1,80,000; Dep 1,26,000; Light&Power 50,000 | 5,96,000 | |
+| **Total Factory Overhead** | | **11,42,000** |
+| **Works Cost** | | **73,02,000** |
+| **Gross Profit** (Sales − Works Cost) | | **26,98,000** |
+| Less: Admin, Selling & Distribution | | 1,40,000 |
+| **Net Profit** | | **25,58,000** |
+
+**✓ Answer: Net Profit = ₹25,58,000.**
+*(Fixed/variable split of Light&Power and Repairs doesn't affect net profit in a static budget — total cost is what matters.)*
+
+---
+
+## Q15 — Multi-Product Master Budget (A, B, C)
+**Given:** Selling prices A 450, B 550, C 650. Sales ratio (qty) A:B:C = 1:2:4. Part prices: D 45, E 15, F 15, G 5. Wage rates: skilled ₹6/hr, unskilled ₹5/hr. Opening stock: A 500, B 1,000, C 3,000, D 1,500, E 1,000, F 20,000, G 10,000. Closing stock (all) = **90% of opening**. Monthly fixed OH: A 15,75,000, B 5,80,000, C 8,45,000 (total ₹30,00,000). Annual profit target ₹1,20,00,000 (= ₹10,00,000/month). Workers: 8 hrs/day × 25 days = 200 hrs/worker/month.
+
+**Per-unit data**
+| Product | Parts (D, E, F, G) | Skilled hr | Unskilled hr | Var OH |
+|---|---|---|---|---|
+| A | 1, 10, 2, 8 | 6 | 8 | 9 |
+| B | 1, 2, 14, 10 | 4 | 6 | 11 |
+| C | 1, 6, 10, 2 | 3 | 6 | 7 |
+
+**Step 1 – Variable cost & contribution per unit**
+- A: Material = 1×45 + 10×15 + 2×15 + 8×5 = 265; Labour = 6×6 + 8×5 = 76; VOH 9 → **VC 350**; Contribution = 450 − 350 = **100**.
+- B: Material = 45 + 30 + 210 + 50 = 335; Labour = 24 + 30 = 54; VOH 11 → **VC 400**; Contribution = **150**.
+- C: Material = 45 + 90 + 150 + 10 = 295; Labour = 18 + 30 = 48; VOH 7 → **VC 350**; Contribution = **300**.
+
+**Step 2 – Sales volume (profit-target equation)**
+Required contribution = Fixed 30,00,000 + Profit 10,00,000 = ₹40,00,000.
+Let A = x, B = 2x, C = 4x → 100x + 150(2x) + 300(4x) = 1,600x = 40,00,000 → **x = 2,500**.
+⇒ A = 2,500, B = 5,000, C = 10,000 units.
+
+**(a) Sales Budget**
+| Product | Qty | Price | Value (₹) |
+|---|---|---|---|
+| A | 2,500 | 450 | 11,25,000 |
+| B | 5,000 | 550 | 27,50,000 |
+| C | 10,000 | 650 | 65,00,000 |
+| **Total** | **17,500** | | **1,03,75,000** |
+
+**(b) Production Budget** (Closing = 90% of opening)
+| | A | B | C |
+|---|---|---|---|
+| Sales | 2,500 | 5,000 | 10,000 |
+| + Closing | 450 | 900 | 2,700 |
+| − Opening | 500 | 1,000 | 3,000 |
+| **Production** | **2,450** | **4,900** | **9,700** |
+
+**(c) Parts Usage Budget** (Production × parts/unit)
+| Part | From A | From B | From C | Total |
+|---|---|---|---|---|
+| D | 2,450 | 4,900 | 9,700 | **17,050** |
+| E | 24,500 | 9,800 | 58,200 | **92,500** |
+| F | 4,900 | 68,600 | 97,000 | **1,70,500** |
+| G | 19,600 | 49,000 | 19,400 | **88,000** |
+
+**(d) Purchase Budget** (Usage + Closing − Opening; closing = 90% of opening)
+| | D | E | F | G |
+|---|---|---|---|---|
+| Usage | 17,050 | 92,500 | 1,70,500 | 88,000 |
+| + Closing (90%) | 1,350 | 900 | 18,000 | 9,000 |
+| − Opening | 1,500 | 1,000 | 20,000 | 10,000 |
+| **Purchase qty** | **16,900** | **92,400** | **1,68,500** | **87,000** |
+| × Price | 45 | 15 | 15 | 5 |
+| **Value (₹)** | **7,60,500** | **13,86,000** | **25,27,500** | **4,35,000** |
+
+**Total purchase value = ₹51,09,000.**
+
+**(e) Manpower Budget** (Production × hrs/unit)
+| | Skilled hrs | Unskilled hrs |
+|---|---|---|
+| A (2,450) | 14,700 | 19,600 |
+| B (4,900) | 19,600 | 29,400 |
+| C (9,700) | 29,100 | 58,200 |
+| **Total hrs** | **63,400** | **1,07,200** |
+| × Rate | ₹6 | ₹5 |
+| **Wages (₹)** | **3,80,400** | **5,36,000** |
+
+Total direct wages = ₹9,16,400. *Workers needed = 63,400/200 ≈ 317 skilled; 1,07,200/200 = 536 unskilled.*
+
+**(f) Master Budget (Marginal-costing format)**
+| Particulars | ₹ |
+|---|---|
+| Sales | 1,03,75,000 |
+| Less: Variable cost — A (2,500×350) 8,75,000 + B (5,000×400) 20,00,000 + C (10,000×350) 35,00,000 | (63,75,000) |
+| **Contribution** | **40,00,000** |
+| Less: Fixed overheads (15,75,000 + 5,80,000 + 8,45,000) | (30,00,000) |
+| **Net Profit (monthly)** | **10,00,000** |
+
+**✓ Answer: Sales mix 2,500 / 5,000 / 10,000 units; monthly net profit = ₹10,00,000 (= ₹1,20,00,000 p.a. target met).**
+
+---
+
+*End of notes — all 15 problems verified correct.*
